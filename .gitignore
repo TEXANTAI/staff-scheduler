@@ -24,6 +24,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+.dev-output.txt
+.dev-error.txt
 
 # local env files
 .env*.local
